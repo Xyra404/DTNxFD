@@ -55,4 +55,3 @@ All optional mod entries use `"required": false`, so the datapack loads cleanly 
 ## Credits & License
 * Icon combines the **Doggy Talents Next** and **Farmer's Delight** icons.
 * See the [`LICENSE`](LICENSE) file for license details.
-```[cite: 3]
