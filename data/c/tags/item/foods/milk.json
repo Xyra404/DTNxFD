@@ -1,0 +1,14 @@
+{
+    "replace": false,
+    "values": [
+        "doggytalents:soy_milk",
+        {
+            "id": "crabbersdelight:coconut_milk",
+            "required": false
+        },
+        {
+            "id": "vegandelight:soymilk_bottle",
+            "required": false
+        }
+    ]
+}

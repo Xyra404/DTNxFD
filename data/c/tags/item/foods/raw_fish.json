@@ -1,0 +1,21 @@
+{
+    "replace": false,
+    "values": [
+        {
+            "id": "#crabbersdelight:raw_seafood",
+            "required": false
+        },
+        {
+            "id": "aquaculture:fish_fillet_raw",
+            "required": false
+        },
+        {
+            "id": "oceansdelight:elder_guardian_slice",
+            "required": false
+        },
+        {
+            "id": "oceansdelight:guardian_tail",
+            "required": false
+        }
+    ]
+}

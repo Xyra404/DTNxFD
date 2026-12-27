@@ -1,0 +1,104 @@
+{
+    "replace": false,
+    "values": [
+        "farmersdelight:dog_food",
+        "farmersdelight:minced_beef",
+        "farmersdelight:beef_patty",
+        "farmersdelight:chicken_cuts",
+        "farmersdelight:cooked_chicken_cuts",
+        "farmersdelight:bacon",
+        "farmersdelight:cooked_bacon",
+        "farmersdelight:cod_slice",
+        "farmersdelight:cooked_cod_slice",
+        "farmersdelight:salmon_slice",
+        "farmersdelight:cooked_salmon_slice",
+        "farmersdelight:mutton_chops",
+        "farmersdelight:cooked_mutton_chops",
+        "farmersdelight:ham",
+        "farmersdelight:smoked_ham",
+        {
+            "id": "crabbersdelight:crab",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:cooked_crab",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:clawster",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:cooked_clawster",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:shrimp",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:cooked_shrimp",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:raw_clam_meat",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:cooked_clam_meat",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:raw_squid_tentacles",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:cooked_squid_tentacles",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:raw_frog_leg",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:cooked_frog_leg",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:cooked_tropical_fish",
+            "required": false
+        },
+        {
+            "id": "crabbersdelight:cooked_tropical_fish_slice",
+            "required": false
+        },
+        {
+            "id": "aquaculture:fish_fillet_raw",
+            "required": false
+        },
+        {
+            "id": "aquaculture:fish_fillet_cooked",
+            "required": false
+        },
+        {
+            "id": "oceansdelight:elder_guardian_slice",
+            "required": false
+        },
+        {
+            "id": "oceansdelight:cooked_elder_guardian_slice",
+            "required": false
+        },
+        {
+            "id": "oceansdelight:guardian_tail",
+            "required": false
+        },
+        {
+            "id": "oceansdelight:cooked_guardian_tail",
+            "required": false
+        },
+        {
+            "id": "vegandelight:tofu",
+            "required": false
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "replace": false,
+    "values": [
+        {
+            "id": "veggiesdelight:sweet_potato",
+            "required": false
+        }
+    ]
+}

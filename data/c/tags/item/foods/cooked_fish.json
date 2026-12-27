@@ -1,0 +1,21 @@
+{
+    "replace": false,
+    "values": [
+        {
+            "id": "#crabbersdelight:cooked_seafood",
+            "required": false
+        },
+        {
+            "id": "aquaculture:fish_fillet_cooked",
+            "required": false
+        },
+        {
+            "id": "oceansdelight:cooked_elder_guardian_slice",
+            "required": false
+        },
+        {
+            "id": "oceansdelight:cooked_guardian_tail",
+            "required": false
+        }
+    ]
+}

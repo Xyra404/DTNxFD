@@ -1,0 +1,30 @@
+{
+    "type": "farmersdelight:cooking",
+    "cookingtime": 200,
+    "experience": 1.0,
+    "ingredients": [
+        {
+            "tag": "c:crops/rice"
+        },
+        {
+            "tag": "c:crops/rice"
+        },
+        {
+            "tag": "c:crops/rice"
+        },
+        {
+            "tag": "c:crops/rice"
+        },
+        {
+            "tag": "c:crops/rice"
+        }
+    ],
+    "recipe_book_tab": "meals",
+    "result": {
+        "id": "doggytalents:rice_bowl",
+        "count": 1
+    },
+    "container": {
+        "id": "minecraft:bowl"
+    }
+}
